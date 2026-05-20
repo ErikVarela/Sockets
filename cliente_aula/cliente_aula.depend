@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1779236419 source:c:\users\aluno.estacioacad\documents\cliente_aula\main.c
+	<stdio.h>
+	<winsock2.h>
+
